@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(205%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(235%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#7b3a14">
+<meta name="description" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/chapter-1-understanding-firewalls-online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz">
+<meta property="og:title" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz">
+<meta property="og:description" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/chapter-1-understanding-firewalls-online/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fchapter-1-understanding-firewalls-online%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz">
+<meta name="twitter:description" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fchapter-1-understanding-firewalls-online%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Chapter 1: Understanding Firewalls &amp;amp; Online Security - Quiz">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 1: Understanding Firewalls &amp; Online Security - Quiz</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --surface-2: #1a2338;
+      --border: #27344f;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --warning: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .school-meta {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+      color: #f8fafc;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .stats strong {
+      color: var(--text);
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #061321;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #23304c;
+    }
+
+    .btn-success {
+      background: var(--success);
+      color: #052010;
+    }
+
+    .btn-success:hover {
+      filter: brightness(1.08);
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .section-marks {
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: var(--surface-2);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .question-item {
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      transition: border-color 0.2s ease;
+    }
+
+    .question-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .question-item.correct {
+      border-color: var(--success);
+      background: linear-gradient(0deg, var(--success-bg), var(--surface-2));
+    }
+
+    .question-item.incorrect {
+      border-color: var(--danger);
+      background: linear-gradient(0deg, var(--danger-bg), var(--surface-2));
+    }
+
+    .q-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .q-text {
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+
+    .q-mark-badge {
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--muted);
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .tf-options {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      font-size: 0.94rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .option-label:hover {
+      border-color: var(--accent);
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .fill-input {
+      width: 100%;
+      max-width: 360px;
+      padding: 10px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.96rem;
+      outline: none;
+    }
+
+    .fill-input:focus {
+      border-color: var(--accent);
+    }
+
+    .feedback {
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .feedback.show {
+      display: block;
+    }
+
+    .feedback.ok {
+      background: var(--success-bg);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+
+    .feedback.bad {
+      background: var(--danger-bg);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.35);
+    }
+
+    .actions-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    #scoreSummary {
+      display: none;
+      background: linear-gradient(135deg, #132238, #172b26);
+      border: 1px solid var(--accent);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    #scoreSummary.show {
+      display: block;
+    }
+
+    .score-big {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .breakdown-box {
+      background: rgba(11, 15, 25, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .breakdown-box .label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .breakdown-box .val {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.35rem;
+      }
+      .options {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="school-meta">Al Forqan Private School &bull; American Division &bull; Academic Year 2026/2027</div>
+      <h1>Chapter 1: Understanding Firewalls &amp; Online Security</h1>
+      <p class="subtitle">Complete all 40 questions across Multiple Choice, True or False, and Fill in the Blanks (1 mark each = 40 marks total).</p>
+      <div class="top-bar">
+        <div class="stats">
+          <span>Answered: <strong id="answeredCount">0</strong> / 40</span>
+          <span>Total Marks: <strong>40</strong></span>
+          <span>Pass Mark: <strong>24 (60%)</strong></span>
+        </div>
+        <button type="button" class="btn btn-secondary" id="downloadHtmlBtn">Download HTML Quiz</button>
+      </div>
+    </header>
+
+    <section id="scoreSummary" aria-live="polite">
+      <div class="score-big" id="finalScoreText">0 / 40 (0%)</div>
+      <div id="finalFeedbackText"></div>
+      <div class="breakdown-grid">
+        <div class="breakdown-box">
+          <div class="label">A. Multiple Choice (Q1–Q20)</div>
+          <div class="val" id="mcqScore">0 / 20</div>
+        </div>
+        <div class="breakdown-box">
+          <div class="label">B. True or False (Q21–Q30)</div>
+          <div class="val" id="tfScore">0 / 10</div>
+        </div>
+        <div class="breakdown-box">
+          <div class="label">C. Complete (Q31–Q40)</div>
+          <div class="val" id="compScore">0 / 10</div>
+        </div>
+      </div>
+    </section>
+
+    <form id="quizForm">
+      <section class="section-card">
+        <div class="section-header">
+          <h2 class="section-title">A. Multiple Choice Questions</h2>
+          <span class="section-marks">Questions 1–20 &bull; 20 Marks</span>
+        </div>
+        <div id="mcqContainer"></div>
+      </section>
+
+      <section class="section-card">
+        <div class="section-header">
+          <h2 class="section-title">B. True or False</h2>
+          <span class="section-marks">Questions 21–30 &bull; 10 Marks</span>
+        </div>
+        <div id="tfContainer"></div>
+      </section>
+
+      <section class="section-card">
+        <div class="section-header">
+          <h2 class="section-title">C. Complete</h2>
+          <span class="section-marks">Questions 31–40 &bull; 10 Marks</span>
+        </div>
+        <div id="compContainer"></div>
+      </section>
+
+      <div class="actions-footer">
+        <button type="submit" class="btn btn-success">Submit &amp; Calculate Marks</button>
+        <button type="button" class="btn btn-secondary" id="resetBtn">Reset Quiz</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const quizData = {
+      mcq: [
+        {
+          id: 1,
+          q: "A firewall is a:",
+          options: { A: "Security system", B: "Game", C: "Printer", D: "Keyboard" },
+          answer: "A",
+          explanation: "A firewall acts as a network security system that controls incoming and outgoing traffic."
+        },
+        {
+          id: 2,
+          q: "A firewall monitors information entering and leaving a:",
+          options: { A: "Computer or network", B: "Book", C: "Screen only", D: "Printer" },
+          answer: "A",
+          explanation: "Firewalls monitor traffic moving into and out of a computer or network."
+        },
+        {
+          id: 3,
+          q: "A firewall helps block:",
+          options: { A: "Suspicious traffic", B: "Good passwords", C: "School files", D: "Images" },
+          answer: "A",
+          explanation: "Firewalls help block suspicious or unauthorized network traffic."
+        },
+        {
+          id: 4,
+          q: "Unauthorized access means access by:",
+          options: { A: "People without permission", B: "Authorized users", C: "Teachers only", D: "Administrators" },
+          answer: "A",
+          explanation: "Unauthorized access occurs when someone accesses data or systems without permission."
+        },
+        {
+          id: 5,
+          q: "Encryption changes readable information into:",
+          options: { A: "Coded data", B: "Images", C: "Paper", D: "Sound" },
+          answer: "A",
+          explanation: "Encryption scrambles plain, readable text into coded data (ciphertext)."
+        },
+        {
+          id: 6,
+          q: "Encryption protects data from:",
+          options: { A: "Unauthorized users", B: "Authorized users", C: "Computers", D: "Keyboards" },
+          answer: "A",
+          explanation: "Encryption keeps data unreadable to unauthorized users who do not have the key."
+        },
+        {
+          id: 7,
+          q: "A public Wi-Fi network may be:",
+          options: { A: "Insecure", B: "Always private", C: "Always encrypted", D: "Offline" },
+          answer: "A",
+          explanation: "Public Wi-Fi networks are often open or shared, making them potentially insecure."
+        },
+        {
+          id: 8,
+          q: "A secure connection helps protect:",
+          options: { A: "Data", B: "Furniture", C: "Paper", D: "Screens" },
+          answer: "A",
+          explanation: "A secure connection protects digital data transmitted over a network."
+        },
+        {
+          id: 9,
+          q: "Students should use passwords that are:",
+          options: { A: "Strong", B: "Very simple", C: "Shared", D: "Their first name only" },
+          answer: "A",
+          explanation: "Strong passwords are much harder for attackers to guess or crack."
+        },
+        {
+          id: 10,
+          q: "Students should avoid suspicious:",
+          options: { A: "Links and messages", B: "Books", C: "Teachers", D: "Files they created" },
+          answer: "A",
+          explanation: "Suspicious links and messages may lead to phishing scams or malware."
+        },
+        {
+          id: 11,
+          q: "Students should connect to:",
+          options: { A: "Trusted Wi-Fi networks", B: "Any unknown network", C: "Every public network", D: "No networks" },
+          answer: "A",
+          explanation: "Connecting to trusted Wi-Fi networks reduces exposure to eavesdropping and attacks."
+        },
+        {
+          id: 12,
+          q: "Devices should be:",
+          options: { A: "Updated regularly", B: "Never updated", C: "Deleted", D: "Shared publicly" },
+          answer: "A",
+          explanation: "Regular updates patch security vulnerabilities and keep devices protected."
+        },
+        {
+          id: 13,
+          q: "Passwords should be:",
+          options: { A: "Private", B: "Shared with friends", C: "Posted online", D: "Very short" },
+          answer: "A",
+          explanation: "Passwords should always be kept private to protect your accounts."
+        },
+        {
+          id: 14,
+          q: "On a shared device, you should:",
+          options: { A: "Log out after use", B: "Leave your account open", C: "Share your password", D: "Disable security" },
+          answer: "A",
+          explanation: "Logging out prevents others using the shared device from accessing your account."
+        },
+        {
+          id: 15,
+          q: "Malware is:",
+          options: { A: "Harmful software", B: "Safe software", C: "A password", D: "A firewall" },
+          answer: "A",
+          explanation: "Malware (malicious software) is designed to harm, exploit, or disrupt devices and data."
+        },
+        {
+          id: 16,
+          q: "Phishing often uses fake messages to:",
+          options: { A: "Steal information", B: "Improve security", C: "Update software", D: "Create backups" },
+          answer: "A",
+          explanation: "Phishing tricks people via deceptive messages into revealing sensitive information."
+        },
+        {
+          id: 17,
+          q: "Combined protection means using:",
+          options: { A: "More than one security tool", B: "No security tools", C: "Only one password", D: "One website" },
+          answer: "A",
+          explanation: "Layered or combined protection uses multiple security measures together."
+        },
+        {
+          id: 18,
+          q: "Encryption can be used in:",
+          options: { A: "Online banking", B: "Messaging", C: "Shopping websites", D: "All of the above" },
+          answer: "D",
+          explanation: "Encryption protects sensitive data across online banking, messaging, and shopping sites."
+        },
+        {
+          id: 19,
+          q: "Cybersecurity helps protect personal:",
+          options: { A: "Information", B: "Furniture", C: "Food", D: "Clothes" },
+          answer: "A",
+          explanation: "Cybersecurity protects personal information, accounts, and digital systems."
+        },
+        {
+          id: 20,
+          q: "Safe online behavior improves:",
+          options: { A: "Privacy and security", B: "Screen size", C: "Keyboard speed", D: "Printer quality" },
+          answer: "A",
+          explanation: "Practicing safe online habits strengthens your privacy and digital security."
+        }
+      ],
+      tf: [
+        {
+          id: 21,
+          q: "A firewall can block suspicious traffic.",
+          answer: "True",
+          explanation: "True — firewalls inspect traffic and block suspicious or unwanted connections."
+        },
+        {
+          id: 22,
+          q: "Encryption makes data easier for unauthorized users to read.",
+          answer: "False",
+          explanation: "False — encryption converts data into coded form so unauthorized users cannot read it."
+        },
+        {
+          id: 23,
+          q: "Public Wi-Fi may have security risks.",
+          answer: "True",
+          explanation: "True — public Wi-Fi networks can expose unencrypted data to others on the network."
+        },
+        {
+          id: 24,
+          q: "Strong passwords improve online security.",
+          answer: "True",
+          explanation: "True — strong passwords make unauthorized account access much harder."
+        },
+        {
+          id: 25,
+          q: "Students should click every suspicious link.",
+          answer: "False",
+          explanation: "False — clicking suspicious links can expose you to phishing or malware."
+        },
+        {
+          id: 26,
+          q: "Devices should be updated regularly.",
+          answer: "True",
+          explanation: "True — updates fix known bugs and security flaws."
+        },
+        {
+          id: 27,
+          q: "Passwords should be shared with friends.",
+          answer: "False",
+          explanation: "False — sharing passwords weakens account security and privacy."
+        },
+        {
+          id: 28,
+          q: "Students should log out after using shared devices.",
+          answer: "True",
+          explanation: "True — logging out protects your personal account on shared computers or tablets."
+        },
+        {
+          id: 29,
+          q: "Malware is harmful software.",
+          answer: "True",
+          explanation: "True — malware is software built to cause harm or unauthorized access."
+        },
+        {
+          id: 30,
+          q: "Phishing messages may try to steal information.",
+          answer: "True",
+          explanation: "True — phishing attempts often impersonate trusted sources to steal passwords or data."
+        }
+      ],
+      complete: [
+        {
+          id: 31,
+          q: "A __________ monitors and filters network traffic.",
+          answer: "firewall",
+          accepted: ["firewall"],
+          explanation: "A firewall monitors and filters incoming and outgoing network traffic."
+        },
+        {
+          id: 32,
+          q: "__________ changes readable information into coded data.",
+          answer: "encryption",
+          accepted: ["encryption"],
+          explanation: "Encryption transforms readable information into coded data."
+        },
+        {
+          id: 33,
+          q: "Harmful software is called __________.",
+          answer: "malware",
+          accepted: ["malware"],
+          explanation: "Harmful software is referred to as malware."
+        },
+        {
+          id: 34,
+          q: "Fake messages designed to steal information are called __________.",
+          answer: "phishing",
+          accepted: ["phishing"],
+          explanation: "Deceptive messages used to steal information are called phishing."
+        },
+        {
+          id: 35,
+          q: "Students should use strong __________.",
+          answer: "passwords",
+          accepted: ["passwords", "password"],
+          explanation: "Using strong passwords helps keep student accounts secure."
+        },
+        {
+          id: 36,
+          q: "Students should connect to trusted __________ networks.",
+          answer: "Wi-Fi",
+          accepted: ["wi-fi", "wifi", "wi fi"],
+          explanation: "Students should connect to trusted Wi-Fi networks."
+        },
+        {
+          id: 37,
+          q: "Students should avoid suspicious links and __________.",
+          answer: "messages",
+          accepted: ["messages", "message"],
+          explanation: "Students should avoid suspicious links and messages."
+        },
+        {
+          id: 38,
+          q: "Devices should be regularly __________.",
+          answer: "updated",
+          accepted: ["updated", "update"],
+          explanation: "Devices should be updated regularly with security patches."
+        },
+        {
+          id: 39,
+          q: "Students should __________ out after using a shared device.",
+          answer: "log",
+          accepted: ["log", "logged"],
+          explanation: "Always log out after using a shared device."
+        },
+        {
+          id: 40,
+          q: "Encryption helps protect personal __________.",
+          answer: "information",
+          accepted: ["information", "data"],
+          explanation: "Encryption helps protect personal information from unauthorized access."
+        }
+      ]
+    };
+
+    const mcqContainer = document.getElementById("mcqContainer");
+    const tfContainer = document.getElementById("tfContainer");
+    const compContainer = document.getElementById("compContainer");
+
+    function renderQuestions() {
+      mcqContainer.innerHTML = quizData.mcq.map(item => `
+        <div class="question-item" id="q-card-${item.id}">
+          <div class="q-top">
+            <div class="q-text">${item.id}. ${item.q}</div>
+            <span class="q-mark-badge" id="badge-${item.id}">1 Mark</span>
+          </div>
+          <div class="options">
+            ${Object.entries(item.options).map(([key, val]) => `
+              <label class="option-label">
+                <input type="radio" name="q${item.id}" value="${key}" onchange="updateAnsweredCount()" />
+                <span><strong>${key}.</strong> ${val}</span>
+              </label>
+            `).join("")}
+          </div>
+          <div class="feedback" id="fb-${item.id}"></div>
+        </div>
+      `).join("");
+
+      tfContainer.innerHTML = quizData.tf.map(item => `
+        <div class="question-item" id="q-card-${item.id}">
+          <div class="q-top">
+            <div class="q-text">${item.id}. ${item.q}</div>
+            <span class="q-mark-badge" id="badge-${item.id}">1 Mark</span>
+          </div>
+          <div class="tf-options">
+            ${["True", "False"].map(opt => `
+              <label class="option-label">
+                <input type="radio" name="q${item.id}" value="${opt}" onchange="updateAnsweredCount()" />
+                <span>${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+          <div class="feedback" id="fb-${item.id}"></div>
+        </div>
+      `).join("");
+
+      compContainer.innerHTML = quizData.complete.map(item => `
+        <div class="question-item" id="q-card-${item.id}">
+          <div class="q-top">
+            <div class="q-text">${item.id}. ${item.q}</div>
+            <span class="q-mark-badge" id="badge-${item.id}">1 Mark</span>
+          </div>
+          <input
+            type="text"
+            class="fill-input"
+            name="q${item.id}"
+            id="input-${item.id}"
+            placeholder="Type your answer..."
+            autocomplete="off"
+            oninput="updateAnsweredCount()"
+          />
+          <div class="feedback" id="fb-${item.id}"></div>
+        </div>
+      `).join("");
+    }
+
+    function updateAnsweredCount() {
+      let count = 0;
+
+      quizData.mcq.forEach(item => {
+        if (document.querySelector(`input[name="q${item.id}"]:checked`)) count++;
+      });
+
+      quizData.tf.forEach(item => {
+        if (document.querySelector(`input[name="q${item.id}"]:checked`)) count++;
+      });
+
+      quizData.complete.forEach(item => {
+        const el = document.getElementById(`input-${item.id}`);
+        if (el && el.value.trim() !== "") count++;
+      });
+
+      document.getElementById("answeredCount").textContent = count;
+    }
+
+    function setQuestionResult(id, isCorrect, correctDisplay, explanation) {
+      const card = document.getElementById(`q-card-${id}`);
+      const badge = document.getElementById(`badge-${id}`);
+      const fb = document.getElementById(`fb-${id}`);
+
+      card.classList.remove("correct", "incorrect");
+      fb.classList.remove("ok", "bad");
+
+      if (isCorrect) {
+        card.classList.add("correct");
+        badge.textContent = "1 / 1 Mark";
+        badge.style.color = "#86efac";
+        badge.style.background = "rgba(34, 197, 94, 0.2)";
+        fb.classList.add("ok", "show");
+        fb.innerHTML = `<strong>Correct!</strong> ${explanation}`;
+      } else {
+        card.classList.add("incorrect");
+        badge.textContent = "0 / 1 Mark";
+        badge.style.color = "#fca5a5";
+        badge.style.background = "rgba(239, 68, 68, 0.2)";
+        fb.classList.add("bad", "show");
+        fb.innerHTML = `<strong>Incorrect.</strong> Correct answer: <strong>${correctDisplay}</strong>. ${explanation}`;
+      }
+    }
+
+    document.getElementById("quizForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let mcqEarned = 0;
+      let tfEarned = 0;
+      let compEarned = 0;
+
+      quizData.mcq.forEach(item => {
+        const selected = document.querySelector(`input[name="q${item.id}"]:checked`);
+        const userVal = selected ? selected.value : null;
+        const ok = userVal === item.answer;
+        if (ok) mcqEarned++;
+        setQuestionResult(
+          item.id,
+          ok,
+          `${item.answer}. ${item.options[item.answer]}`,
+          item.explanation
+        );
+      });
+
+      quizData.tf.forEach(item => {
+        const selected = document.querySelector(`input[name="q${item.id}"]:checked`);
+        const userVal = selected ? selected.value : null;
+        const ok = userVal === item.answer;
+        if (ok) tfEarned++;
+        setQuestionResult(item.id, ok, item.answer, item.explanation);
+      });
+
+      quizData.complete.forEach(item => {
+        const input = document.getElementById(`input-${item.id}`);
+        const raw = input.value.trim().toLowerCase().replace(/\s+/g, " ");
+        const ok = item.accepted.some(acc => acc.toLowerCase() === raw);
+        if (ok) compEarned++;
+        setQuestionResult(item.id, ok, item.answer, item.explanation);
+      });
+
+      const totalEarned = mcqEarned + tfEarned + compEarned;
+      const totalPossible = 40;
+      const pct = Math.round((totalEarned / totalPossible) * 100);
+
+      document.getElementById("finalScoreText").textContent = `${totalEarned} / ${totalPossible} Marks (${pct}%)`;
+      document.getElementById("mcqScore").textContent = `${mcqEarned} / 20`;
+      document.getElementById("tfScore").textContent = `${tfEarned} / 10`;
+      document.getElementById("compScore").textContent = `${compEarned} / 10`;
+
+      const summaryEl = document.getElementById("scoreSummary");
+      const feedbackEl = document.getElementById("finalFeedbackText");
+
+      if (pct >= 80) {
+        feedbackEl.textContent = "Excellent work! You have a strong grasp of firewalls, encryption, and online safety.";
+      } else if (pct >= 60) {
+        feedbackEl.textContent = "Good job! You passed. Review the highlighted items below to master every concept.";
+      } else {
+        feedbackEl.textContent = "Keep practicing! Review the feedback on each question and try again.";
+      }
+
+      summaryEl.classList.add("show");
+      summaryEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", function () {
+      document.getElementById("quizForm").reset();
+      document.getElementById("scoreSummary").classList.remove("show");
+      document.getElementById("answeredCount").textContent = "0";
+
+      for (let i = 1; i <= 40; i++) {
+        const card = document.getElementById(`q-card-${i}`);
+        const badge = document.getElementById(`badge-${i}`);
+        const fb = document.getElementById(`fb-${i}`);
+        card.classList.remove("correct", "incorrect");
+        badge.textContent = "1 Mark";
+        badge.style.color = "";
+        badge.style.background = "";
+        fb.className = "feedback";
+        fb.innerHTML = "";
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("downloadHtmlBtn").addEventListener("click", function () {
+      const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Chapter-1-Firewalls-Online-Security-Quiz.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    renderQuestions();
+  </script>
+</body>
+</html>
+
